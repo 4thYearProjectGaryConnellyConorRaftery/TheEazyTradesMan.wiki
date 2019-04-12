@@ -7,4 +7,10 @@ When the customer navigates to this web-app for the first time, they are greeted
 
 <p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060116-c336c900-5d5d-11e9-83d4-95cfd4f78cb7.PNG" width="500" height="400"></p>
 
+Once the customer registers with a valid email address and fills in all of the form fields, simply click the "Register as Customer" button.
+
+When they do this, they can press the login hyperlink which will automatically log them into the system. If they are navigating to this app, and already have an account, they will be met with the login page.
+
+<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060408-ab137980-5d5e-11e9-85bf-ecf06023321d.PNG" width="500" height="400"></p>
+
 ## Worker Experience
