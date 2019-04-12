@@ -74,4 +74,6 @@ If a workers request has been accepted by the customer, this will appear under a
 
 When the request has been accepted, the customers contact information now becomes visible to the worker so they can begin corresponding. 
 
-If the customer wishes to update their profile, they can do so by navigating to the ""
+If the customer wishes to update their profile, they can do so by navigating to the "Edit Profile" view through the navigation bar.
+
+![UpdateProfile](https://user-images.githubusercontent.com/22517451/56062491-70acdb00-5d64-11e9-9eac-c1d918851503.PNG)
