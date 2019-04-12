@@ -59,3 +59,7 @@ When the customer rates the worker, the workers rating on their profile will ins
 The workers login and register experience is the same as that for the customer. When a worker logs in, the fist page they see is the workers home page.
 
 ![WorkerHome](https://user-images.githubusercontent.com/22517451/56061929-c54f5680-5d62-11e9-8746-a5da5ba0438d.PNG)
+
+This view allows the worker to look through all available jobs. If they see a job they like the look of, they can view the jobs location on google maps.
+
+![Maps](https://user-images.githubusercontent.com/22517451/56062029-08112e80-5d63-11e9-8ef3-ac743cf0e4e0.PNG)
