@@ -37,6 +37,10 @@ If a worker has requested the customers job, they can view that request by press
 
 ![ViewRequests](https://user-images.githubusercontent.com/22517451/56061611-d0ee4d80-5d61-11e9-8b00-7ccf05952d15.PNG)
 
+From here, the customer can see the name, trade and rating of the workers that requested this job. If they wish to learn more about this worker they can click the "View Profile" button.
+
+![ViewWorkerProfile](https://user-images.githubusercontent.com/22517451/56061677-098e2700-5d62-11e9-902f-6031bf173627.PNG)
+
  
 
 ## Worker Experience
