@@ -55,3 +55,7 @@ When the customer rates the worker, the workers rating on their profile will ins
  
 
 ## Worker Experience
+
+The workers login and register experience is the same as that for the customer. When a worker logs in, the fist page they see is the workers home page.
+
+![WorkerHome](https://user-images.githubusercontent.com/22517451/56061929-c54f5680-5d62-11e9-8746-a5da5ba0438d.PNG)
