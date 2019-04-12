@@ -31,7 +31,8 @@ When the user has posted a job, they can manage their jobs by navigating to the 
 
 The worker can edit the job they posted by hitting the "Edit" button.
 
-![Edit](https://user-images.githubusercontent.com/22517451/56061131-83251580-5d60-11e9-9c5c-84f32f4e1eb4.PNG =24x48)
+
+<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56061131-83251580-5d60-11e9-9c5c-84f32f4e1eb4.PNG" width="700" height="500"></p>
  
 
 ## Worker Experience
