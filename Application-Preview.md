@@ -71,3 +71,7 @@ If the worker wishes to request the job, they simply hit the "Request" button, w
 If a workers request has been accepted by the customer, this will appear under a different heading on the same view.
 
 ![Accepted](https://user-images.githubusercontent.com/22517451/56062365-07c56300-5d64-11e9-8349-1d4a16b00981.PNG)
+
+When the request has been accepted, the customers contact information now becomes visible to the worker so they can begin corresponding. 
+
+If the customer wishes to update their profile, they can do so by navigating to the ""
