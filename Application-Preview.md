@@ -13,4 +13,8 @@ When they do this, they can press the login hyperlink which will automatically l
 
 <p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060408-ab137980-5d5e-11e9-85bf-ecf06023321d.PNG" width="500" height="400"></p>
 
+When the customer logs in with a valid email and password, they will be automatically routed to the customer home page.
+
+<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060514-004f8b00-5d5f-11e9-90af-d624383b180d.PNG" width="500" height="400"></p>
+
 ## Worker Experience
