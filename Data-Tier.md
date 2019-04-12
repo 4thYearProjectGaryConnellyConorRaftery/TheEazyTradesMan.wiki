@@ -14,5 +14,11 @@ The data tier in this application is spread across two different databases, each
 ### Mongo Database
 ![Mongo](https://user-images.githubusercontent.com/22517451/56063691-e9f9fd00-5d67-11e9-87fe-0b3845150200.png)
 
+MongoDB is a NoSQL database that uses a JSON like syntax called BSON(Binary-JSON). MongoDB stored data in documents as apposed to related tables with a relational database. This document storage makes MongoDB essential for projects that require flexible scalability. This is because Mongo databases can be sharded across multiple nodes.
+
+In this project, mongo is used to store all of the non-sensitive application data. This data includes jobs that have been posted, worker profile information, customer jobs information etc. This data can easily be queried using Hibernate OGM, which plugs seamlessly into java applications(This will be discussed more in the logic tier section).
+
 
 ### Firebase
+
+![FireBase](https://user-images.githubusercontent.com/22517451/56064138-0c404a80-5d69-11e9-9125-eec60956ba3f.png)
