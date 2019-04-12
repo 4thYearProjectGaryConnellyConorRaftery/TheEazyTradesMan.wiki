@@ -29,9 +29,13 @@ When the user has posted a job, they can manage their jobs by navigating to the 
 
 ![ManageJobs](https://user-images.githubusercontent.com/22517451/56060831-d77bc580-5d5f-11e9-9624-cdbc4b42c97c.PNG)
 
-The worker can edit the job they posted by hitting the "Edit" button.
+The customer can edit the job they posted by hitting the "Edit" button.
 
 ![Edit](https://user-images.githubusercontent.com/22517451/56061131-83251580-5d60-11e9-9c5c-84f32f4e1eb4.PNG)
+
+If a worker has requested the customers job, they can view that request by pressing "View Requests".
+
+![ViewRequests](https://user-images.githubusercontent.com/22517451/56061611-d0ee4d80-5d61-11e9-8b00-7ccf05952d15.PNG)
 
  
 
