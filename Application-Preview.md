@@ -5,29 +5,29 @@ This is a run through of the application in it's entirety. This preview will be 
 
 When the customer navigates to this web-app for the first time, they are greeted with the registration page.
 
-<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060116-c336c900-5d5d-11e9-83d4-95cfd4f78cb7.PNG" width="700" height="400"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060116-c336c900-5d5d-11e9-83d4-95cfd4f78cb7.PNG" width="700" height="500"></p>
 
 Once the customer registers with a valid email address and fills in all of the form fields, simply click the "Register as Customer" button.
 
 When they do this, they can press the login hyperlink which will automatically log them into the system. If they are navigating to this app, and already have an account, they will be met with the login page.
 
-<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060408-ab137980-5d5e-11e9-85bf-ecf06023321d.PNG" width="700" height="400"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060408-ab137980-5d5e-11e9-85bf-ecf06023321d.PNG" width="700" height="500"></p>
 
 When the customer logs in with a valid email and password, they will be automatically routed to the customer home page.
 
-<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060514-004f8b00-5d5f-11e9-90af-d624383b180d.PNG" width="700" height="400"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060514-004f8b00-5d5f-11e9-90af-d624383b180d.PNG" width="700" height="500"></p>
 
 This home page is just a list of all jobs that have been shared by customers. The reason this view is available to the customers, is so that in the case that this is the customers first time to visit the application, they will get a chance to see how other people are sharing their jobs and the level of detail they are providing.
 
 From this page, the user can navigate to the "Post Job" view, with the pencil icon beside it. 
 
-<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060674-6fc57a80-5d5f-11e9-985c-044d538f70c7.PNG" width="700" height="400"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060674-6fc57a80-5d5f-11e9-985c-044d538f70c7.PNG" width="700" height="500"></p>
 
 On this view, the customer can fill out the required information needed to share a job on this platform. 
 
 When the user has posted a job, they can manage their jobs by navigating to the "My Jobs" view using the navigation bar. 
 
-<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060831-d77bc580-5d5f-11e9-9624-cdbc4b42c97c.PNG" width="700" height="400"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060831-d77bc580-5d5f-11e9-9624-cdbc4b42c97c.PNG" width="700" height="500"></p>
  
 
 ## Worker Experience
