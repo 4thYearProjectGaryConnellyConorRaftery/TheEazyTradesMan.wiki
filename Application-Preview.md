@@ -17,4 +17,10 @@ When the customer logs in with a valid email and password, they will be automati
 
 <p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060514-004f8b00-5d5f-11e9-90af-d624383b180d.PNG" width="500" height="400"></p>
 
+This home page is just a list of all jobs that have been shared by customers. The reason this view is available to the customers, is so that in the case that this is the customers first time to visit the application, they will get a chance to see how other people are sharing their jobs and the level of detail they are providing.
+
+From this page, the user can navigate to the "Post Job" view, with the pencil icon beside it. 
+
+<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060674-6fc57a80-5d5f-11e9-985c-044d538f70c7.PNG" width="500" height="400"></p>
+
 ## Worker Experience
