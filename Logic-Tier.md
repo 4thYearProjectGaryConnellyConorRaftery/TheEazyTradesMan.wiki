@@ -12,4 +12,10 @@ The logic tier in this application makes use of a few technologies. WildFly is u
 ### Database Connectivity
 ![Hibernate](https://user-images.githubusercontent.com/22517451/56066451-b0c58b00-5d6f-11e9-8c8e-00c99b248b7b.png)
 
-Hibernate OGM(Object Grid Mapping), is an API that allows Java applications to connect with and query NoSQL databases. It follows the JPA standards and is extremely intuitive to use for anyone who has used the generic Hibernate before. Hibernate makes use of a persistence unit to configure what database/s the java application needs to transact with. 
+Hibernate OGM(Object Grid Mapping), is an API that allows Java applications to connect with and query NoSQL databases. It follows the JPA standards and is extremely intuitive to use for anyone who has used the generic Hibernate before. Hibernate makes use of a "persistence unit" to configure what database/s the java application needs to transact with. 
+
+### Database Querying
+Hibernate has it's own syntax for querying the database called HQL(Hibernate Query Language). In order to query data from a Java/Hibernate application, one needs to have a handle on the "Entity Manager". This entity manager is what is in charge of querying the database, as well as mapping java objects to and from the necessary format needed for storage in a particular database. This abstracts the complexities from the developer of manually mapping java objects to and from the format it is stored in the database.
+
+### RESTful Service
+![REST](https://user-images.githubusercontent.com/22517451/56066962-4e6d8a00-5d71-11e9-8cf7-27d8c256e8df.gif)
