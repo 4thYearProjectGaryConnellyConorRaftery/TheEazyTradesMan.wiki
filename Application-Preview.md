@@ -41,6 +41,12 @@ From here, the customer can see the name, trade and rating of the workers that r
 
 ![ViewWorkerProfile](https://user-images.githubusercontent.com/22517451/56061677-098e2700-5d62-11e9-902f-6031bf173627.PNG)
 
+The customer can accept or ignore this request. If they accept the request, the worker will get a notification of this, and will then be able to see the customers contact information on the job. 
+
+When the job is completed, the customer can give the worker a rating out of 100.
+
+![RateJob](https://user-images.githubusercontent.com/22517451/56061788-5eca3880-5d62-11e9-9dfc-942ce2fd3747.PNG)
+
  
 
 ## Worker Experience
