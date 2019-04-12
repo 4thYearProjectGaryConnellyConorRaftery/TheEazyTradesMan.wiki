@@ -64,4 +64,6 @@ This view allows the worker to look through all available jobs. If they see a jo
 
 ![Maps](https://user-images.githubusercontent.com/22517451/56062029-08112e80-5d63-11e9-8ef3-ac743cf0e4e0.PNG)
 
-If the worker wishes to request the job, they simply hit the "Request" button, with the tiny wrench on it. When they click this button, they can navigate to the 
+If the worker wishes to request the job, they simply hit the "Request" button, with the tiny wrench on it. When they click this button, they can navigate to the "My Jobs" view on the navigation bar,  this view will then display any jobs they have requested, and will tell them whether the request has been accepted or not.
+
+![ViewRequests](https://user-images.githubusercontent.com/22517451/56062194-8c63b180-5d63-11e9-8322-0cfc05c498f5.PNG)
