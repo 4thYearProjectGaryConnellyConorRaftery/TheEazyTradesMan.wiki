@@ -47,6 +47,11 @@ When the job is completed, the customer can give the worker a rating out of 100.
 
 ![RateJob](https://user-images.githubusercontent.com/22517451/56061788-5eca3880-5d62-11e9-9dfc-942ce2fd3747.PNG)
 
+When the customer rates the worker, the workers rating on their profile will instantly be updated.
+
+![UpdatedRating](https://user-images.githubusercontent.com/22517451/56061839-85886f00-5d62-11e9-833e-401adb88254e.PNG)
+
+
  
 
 ## Worker Experience
