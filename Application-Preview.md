@@ -63,3 +63,5 @@ The workers login and register experience is the same as that for the customer. 
 This view allows the worker to look through all available jobs. If they see a job they like the look of, they can view the jobs location on google maps.
 
 ![Maps](https://user-images.githubusercontent.com/22517451/56062029-08112e80-5d63-11e9-8ef3-ac743cf0e4e0.PNG)
+
+If the worker wishes to request the job, they simply hit the "Request" button, with the tiny wrench on it. When they click this button, they can navigate to the 
