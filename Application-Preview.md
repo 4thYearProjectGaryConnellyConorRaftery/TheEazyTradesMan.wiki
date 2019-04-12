@@ -5,7 +5,7 @@ This is a run through of the application in it's entirety. This preview will be 
 
 When the customer navigates to this web-app for the first time, they are greeted with the registration page.
 
-<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060116-c336c900-5d5d-11e9-83d4-95cfd4f78cb7.PNG" width="700" height="500"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060116-c336c900-5d5d-11e9-83d4-95cfd4f78cb7.PNG" width="700" height="300"></p>
 
 Once the customer registers with a valid email address and fills in all of the form fields, simply click the "Register as Customer" button.
 
