@@ -23,4 +23,11 @@ From this page, the user can navigate to the "Post Job" view, with the pencil ic
 
 <p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060674-6fc57a80-5d5f-11e9-985c-044d538f70c7.PNG" width="500" height="400"></p>
 
+On this view, the customer can fill out the required information needed to share a job on this platform. 
+
+When the user has posted a job, they can manage their jobs by navigating to the "My Jobs" view using the navigation bar. 
+
+<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56060831-d77bc580-5d5f-11e9-9624-cdbc4b42c97c.PNG" width="500" height="400"></p>
+ 
+
 ## Worker Experience
