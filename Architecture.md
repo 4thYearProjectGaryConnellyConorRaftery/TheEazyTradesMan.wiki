@@ -12,6 +12,17 @@ MongoDB is a cross-platform document-oriented database program. Classified as a 
 Firebase is a mobile and wep application platform that is developed and maintained by Google. Firebase also has user authentication services available. In this system, Firebase was used to store user's usernames and passwords. Firebase is then used to authenticate the users when they login or register with an account. To read more about how this process works please refer to the [Data Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Data-Tier) section of this wiki, or read the "Firebase" section of the "System Design" chapter in the dissertation.  
 
 ## Logic Tier:
-The logic tier, sometimes known as the presentation tier, is the components in the system that deal with the business logic that drive the application. The technologies that are used to operate this tier are Java, Jax-rs and Hibernate OGM. Java is the programming language used to create the tier. Jax-rs is is a java API that can be used to create RESTful services using the java programming language. In this application, Jax-rs was is used to expose job, worker, and customer data to application clients through REST endpoints. Hibernate OGM(Object Grid Mapping) is an API that follows JPA(Java Persistence API) standards. In this system, Hibernate OGM is used to transact data to and from the Mongo database and the java application. To find out more about how these processes work please refer to the [Logic Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Logic-Tier) or read the "Logic Tier" section of the "System Design" chapter of the dissertation. To find out more about the technologies that operate these processes please read the "Logic Tier" section of the "Technologies" chapter in the dissertation.
+The logic tier, sometimes known as the presentation tier, is the components in the system that deal with the business logic that drive the application. The main technologies that are used to operate this tier are Java, Jax-rs and Hibernate OGM. 
+
+### Java
+Java is the programming language used to create the tier. Jax-rs is is a java API that can be used to create RESTful services using the java programming language. 
+
+### Jax-rs
+In this application, Jax-rs was is used to expose job, worker, and customer data to application clients through REST endpoints.
+
+###
+ Hibernate OGM(Object Grid Mapping) is an API that follows JPA(Java Persistence API) standards. In this system, Hibernate OGM is used to transact data to and from the Mongo database and the java application.
+
+ To find out more about how these processes work please refer to the [Logic Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Logic-Tier) or read the "Logic Tier" section of the "System Design" chapter of the dissertation. To find out more about the technologies that operate these processes please read the "Logic Tier" section of the "Technologies" chapter in the dissertation.
 
 ## Presentation Tier:
