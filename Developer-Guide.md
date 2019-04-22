@@ -68,6 +68,7 @@ To run the mongo server, you need to navigate to the bin folder inside wherever 
 
 ### Starting the Java Backend
 To start the java backend's Thorntail server, you need to open a command console in the "ProjectBackeEnd" folder. If you made any changes to the code you will need to do a "mvn clean install". Once this is done you can cd into the "target" directory. Once inside the target directory, type "java - jar demo-thorntail.jar".
+
 ![StartBackEnd](https://user-images.githubusercontent.com/22517451/56507723-24a72680-651a-11e9-920c-0ddaa0c2ffdb.PNG)
 
 ![Ready](https://user-images.githubusercontent.com/22517451/56507751-3092e880-651a-11e9-928f-f8b2a4ff3e76.PNG)
