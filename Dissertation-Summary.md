@@ -14,15 +14,21 @@ In the context chapter of the dissertation, the development team will give the n
 
 
 ## Methodology
+
 ![methodology](https://user-images.githubusercontent.com/22517451/56517320-8e342e80-6534-11e9-999d-0ea936ab0ab0.png)
 
 The methodology chapter of the dissertation document discusses in detail, the methodologies used during development of the project.  This section details how the team  goes  about  planning  and  controlling  the  development  process  of  the application.  This section will also cover version control,  agile,  testing and sprints. To summarise this into a couple of sentences, the development team made use of agile development concepts. The project was developed in a series of sprints(each sprint lasting about three weeks). The development team also carried out various black-box and white-box test against the project throughout development which are also discussed in more detail in this chapter.
 
 ## Technology Review
+
 ![technology](https://user-images.githubusercontent.com/22517451/56517638-4eba1200-6535-11e9-8e81-512d23c6b0c5.jpg)
 
 The technology review chapter goes through the entire suite of technologies used to develop the project.  Any tools and technologies used to aid in development, version control, testing, dependency management and building will be discussed and reviewed. This review is a simple summary of why that specific technology was used and how well it worked with the project.
 
 ## System Design
+
+![systemDesign](https://user-images.githubusercontent.com/22517451/56517789-ba9c7a80-6535-11e9-8aab-ee2e1a67b8d1.png)
+
+This chapter will look into giving a detailed explanation of the overall system architecture  and  implementation.   This  chapter  breaks  down  the  different components in the system, and along with using diagrams and code snippets explains how the application was put together from the ground up. This chapter breaks the project down into three tiers, the data tier, the logic tier and the presentation tier. The development, implementation and integration of each of these tiers will be discussed in great detail in this chapter. 
 ## System Evaluation
 ## Conclusion
