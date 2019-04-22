@@ -62,5 +62,7 @@ This project can be up and running in three simple steps.
 
 ### Starting the Mongo Server
 
+To run the mongo server, you need to navigate to the bin folder inside wherever you have all of your mongo files. Inside the bin folder, navigate to the mongod.exe, and double click the executable. You will know the server has started when it days it is waiting for connections on port 27017. 
+
 
  
