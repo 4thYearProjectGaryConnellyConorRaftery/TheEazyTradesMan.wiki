@@ -8,6 +8,9 @@ The data tier is the term used to describe the components of the application tha
 ### MongoDG
 MongoDB is a cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemata. In this application, the Mongo database was used to store user and general application data. For a more detailed explanation of this, please refer to the [Data Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Data-Tier) wiki page, or read the "Data Tier" section in the "System Design" chapter of the dissertation.
 
+### Firebase
+
 ## Logic Tier:
+The logic tier, sometimes known as the presentation tier, is the components in the system that deal with the business logic that drive the application. The technologies that are used to operate this tier are Java, Jax-rs and Hibernate OGM. Java is the programming language used to create the tier. Jax-rs is is a java API that can be used to create RESTful services using the java programming language. In this application, Jax-rs was is used to expose job, worker, and customer data to application clients through REST endpoints. Hibernate OGM(Object Grid Mapping) is an API that follows JPA(Java Persistence API) standards. In this system, Hibernate OGM is used to transact data to and from the Mongo database and the java application. To find out more about how these processes work please refer to the [Logic Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Logic-Tier) or read the "Logic Tier" section of the "System Design" chapter of the dissertation. To find out more about the technologies that operate these processes please read the "Logic Tier" section of the "Technologies" chapter in the dissertation.
 
 ## Presentation Tier:
