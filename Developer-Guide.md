@@ -28,5 +28,12 @@ To import all of the necessary dependencies for the project back-end, you need t
 
 
 This will open up the git command prompt. If you do not have git on your system, simply navigate to this directory using the default cmd.
+From here, you just need to type "mvn clean install". This will download and install all of the maven dependencies this project requires for the back-end.
+
+### Front-end Dependencies
+
+To download and install the dependencies needed by the project front end, you only need navigate to the "ProjectFrontEnd" folder in a command console, and type "npm install". This will install any angular dependencies the project's front-end requires.
+
+After this, you should have all of the required dependencies on your system to run this application locally.
 
 
