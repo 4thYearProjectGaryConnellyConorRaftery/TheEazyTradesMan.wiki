@@ -14,6 +14,10 @@ In the context chapter of the dissertation, the development team will give the n
 
 
 ## Methodology
+![methodology](https://user-images.githubusercontent.com/22517451/56517320-8e342e80-6534-11e9-999d-0ea936ab0ab0.png)
+
+The methodology chapter of the dissertation document discusses in detail, the methodologies used during development of the project.  This section details how the team  goes  about  planning  and  controlling  the  development  process  of  the application.  This section will also cover version control,  agile,  testing and sprints. To summarise this into a couple of sentences, the development team made use of agile development concepts. The project was developed in a series of sprints(each sprint lasting about three weeks). The development team also carried out various black-box and white-box test against the project throughout development which are also discussed in more detail in this chapter.
+
 ## Technology Review
 ## System Design
 ## System Evaluation
