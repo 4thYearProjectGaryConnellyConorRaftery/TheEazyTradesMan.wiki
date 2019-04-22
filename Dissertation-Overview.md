@@ -39,6 +39,8 @@ This chapter will look into giving a detailed explanation of the overall system 
 In the system evaluation chapter, the application as a whole will be evaluated in the areas of robustness,  testing,  scalability,  space/time complexity,usability and limitations.  Diagrams and code snippets will be provided to support the evaluation. This chapter also goes through some of the limitations of the application. An example of a limitation would be security. There are very few security features implemented in this project and it is one thing that the development team 
 believes they should have spent more time on.
 
-
-
 ## Conclusion
+
+![Conclusion](https://user-images.githubusercontent.com/22517451/56518870-765ea980-6538-11e9-997e-63872085eafa.jpg)
+
+The conclusion will summarise the project against the development team’soriginal  aims  and  objectives.   The  various  valuable  lessons  that  the  devel-opment team learned throughout this projects construction will also be dis-cussed in detail as well as possible future developments.
