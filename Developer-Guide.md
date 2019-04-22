@@ -18,4 +18,12 @@ Download the project from github by navigating to the [repository](https://githu
 
 ![Download](https://user-images.githubusercontent.com/22517451/56504820-b2cadf00-6511-11e9-8abd-09bf42ac03d0.PNG)
 
+## Project Dependencies
+Before this project can be run, it first needs to import all of the dependencies the project uses. 
+
+### Back-end Dependencies
+To import all of the necessary dependencies for the project back-end, you need to navigate to the "ProjectBackEnd" folder of the repository. Once there, you need to right click anywhere in that directory, and click "Git Bash Here".
+
+
+
 
