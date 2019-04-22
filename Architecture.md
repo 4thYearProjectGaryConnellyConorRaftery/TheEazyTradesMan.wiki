@@ -20,7 +20,7 @@ Java is the programming language used to create the tier. Jax-rs is is a java AP
 ### Jax-rs
 In this application, Jax-rs was is used to expose job, worker, and customer data to application clients through REST endpoints.
 
-###
+### Hibernate OGM
  Hibernate OGM(Object Grid Mapping) is an API that follows JPA(Java Persistence API) standards. In this system, Hibernate OGM is used to transact data to and from the Mongo database and the java application.
 
  To find out more about how these processes work please refer to the [Logic Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Logic-Tier) or read the "Logic Tier" section of the "System Design" chapter of the dissertation. To find out more about the technologies that operate these processes please read the "Logic Tier" section of the "Technologies" chapter in the dissertation.
