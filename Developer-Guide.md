@@ -23,6 +23,7 @@ Before this project can be run, it first needs to import all of the dependencies
 
 ### Back-end Dependencies
 To import all of the necessary dependencies for the project back-end, you need to navigate to the "ProjectBackEnd" folder of the repository. Once there, you need to right click anywhere in that directory, and click "Git Bash Here".
+
 ![GitBash](https://user-images.githubusercontent.com/22517451/56505262-1acdf500-6513-11e9-9c56-a4d7b6b8a236.PNG)
 
 
