@@ -30,5 +30,10 @@ The technology review chapter goes through the entire suite of technologies used
 ![systemDesign](https://user-images.githubusercontent.com/22517451/56517789-ba9c7a80-6535-11e9-8aab-ee2e1a67b8d1.png)
 
 This chapter will look into giving a detailed explanation of the overall system architecture  and  implementation.   This  chapter  breaks  down  the  different components in the system, and along with using diagrams and code snippets explains how the application was put together from the ground up. This chapter breaks the project down into three tiers, the data tier, the logic tier and the presentation tier. The development, implementation and integration of each of these tiers will be discussed in great detail in this chapter. 
+
+
 ## System Evaluation
+
+
+
 ## Conclusion
