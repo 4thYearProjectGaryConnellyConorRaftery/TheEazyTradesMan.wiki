@@ -12,3 +12,7 @@ The tools you need to to have on your device before downloading this project are
 * Angular6 - [Angular](https://angular.io/).
 * Angular CLI - [CLI](https://cli.angular.io/).
 
+
+## Project Download
+Download the project from github by navigating to the [repository](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan) and clicking "Download ZIP".
+
