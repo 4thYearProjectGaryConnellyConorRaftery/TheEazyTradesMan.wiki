@@ -37,4 +37,10 @@ To download and install the dependencies needed by the project front end, you on
 
 After this, you should have all of the required dependencies on your system to run this application locally.
 
+## IDEs
+There are two IDEs recommended for development with this project, Eclipse IDE and Visual Studio Code. Of course, the IDEs you use will be down to personal preference, but if you also choose to use these IDEs, this is how you set up the project for them.
 
+### Eclipse
+This project uses eclipse to edit the project's java back end. To import this part of the project into eclipse, you need to open eclipse to your workspace. You then need to click "File > Import > Existing Maven Projects". You then simply need to browse browse to the project folder and click the "ProjectBackEnd" folder and click finish.
+
+ 
