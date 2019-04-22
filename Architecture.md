@@ -23,6 +23,13 @@ In this application, Jax-rs was is used to expose job, worker, and customer data
 ### Hibernate OGM
  Hibernate OGM(Object Grid Mapping) is an API that follows JPA(Java Persistence API) standards. In this system, Hibernate OGM is used to transact data to and from the Mongo database and the java application.
 
- To find out more about how these processes work please refer to the [Logic Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Logic-Tier) or read the "Logic Tier" section of the "System Design" chapter of the dissertation. To find out more about the technologies that operate these processes please read the "Logic Tier" section of the "Technologies" chapter in the dissertation.
+ To find out more about how these processes work please refer to the [Logic Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Logic-Tier) page of this wiki, or read the "Logic Tier" section of the "System Design" chapter of the dissertation. To find out more about the technologies that operate these processes please read the "Logic Tier" section of the "Technologies" chapter in the dissertation.
 
 ## Presentation Tier:
+The presentation tier is the phrase used to describe the components of the system that the end users interact with. In this application, Angular6 and Bootstrap are the main technologies that make up the presentation tier.
+
+### Angular6
+Angular is a popular web application development framework that is also maintained by google. The version of angular used in the development of this project was Angular6. Angular has tools and APIs that make it very easy to interact with REST endpoints, meaning that it was a very useful web-client to the RESTful service that was developed with Java. Angular also provides a nice interface for working with Firebase which made it the ideal client for user authentication. For more information about how this was integrated into the project please take a look at the [Presentation Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Presentation-Tier) page of this wiki, or read the "Presentation Tier" section of the "System Design" chapter in the dissertation.
+
+### Bootstrap
+Bootstrap is an open source CSS framework that provides templates for styling dynamic web-applications. Bootstrap was the main tool used to create the ideal look and feel for the project. 
