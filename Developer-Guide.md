@@ -1,3 +1,14 @@
 ![DeveloperGuide](https://user-images.githubusercontent.com/22517451/56504054-3d5e0f00-650f-11e9-9f9b-c998ad3fa1fa.jpg)
 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
+
+## Tools
+The tools you need to to have on your device before downloading this project are as follows:
+
+* Java 8 - [JDK8](https://www.oracle.com/technetwork/java/javaee/downloads/jdk8-downloads-2133151.html). 
+* Maven - [Apache Maven](https://maven.apache.org/).
+* MongoDB - [Mongo](https://www.mongodb.com/download-center).
+* Eclipse IDE - [Eclipse](https://www.eclipse.org/downloads/).
+* Angular6 - [Angular](https://angular.io/).
+* Angular CLI - [CLI](https://cli.angular.io/).
+
