@@ -52,4 +52,8 @@ To open this project in Visual Studio code, you only need to navigate to the "Pr
 
 ![VS](https://user-images.githubusercontent.com/22517451/56506482-836aa100-6516-11e9-9c49-3d367870d01d.PNG)
 
+## Mongo
+
+In order for this application to be able to do anything, it needs to have a local database to connect to. You need to create a database called todoDB. Once this database is created, you will need to create three collection to store the relevant application data. These collections need to be called Job, Customer and Worker. For information on how to create this database and the associated collections, please reference this free online beginners crash course on Mongo - [Tutorials Point](https://www.tutorialspoint.com/mongodb/).
+
  
