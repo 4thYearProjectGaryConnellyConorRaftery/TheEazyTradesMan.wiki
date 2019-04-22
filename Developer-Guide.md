@@ -43,4 +43,8 @@ There are two IDEs recommended for development with this project, Eclipse IDE an
 ### Eclipse
 This project uses eclipse to edit the project's java back end. To import this part of the project into eclipse, you need to open eclipse to your workspace. You then need to click "File > Import > Existing Maven Projects". You then simply need to browse browse to the project folder and click the "ProjectBackEnd" folder and click finish.
 
+![ImportMaven](https://user-images.githubusercontent.com/22517451/56506337-0e976700-6516-11e9-8196-f13aa6c89960.PNG)
+
+![Open](https://user-images.githubusercontent.com/22517451/56506363-1e16b000-6516-11e9-912a-b65e95aebef6.PNG)
+
  
