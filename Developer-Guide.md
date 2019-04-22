@@ -66,7 +66,7 @@ To run the mongo server, you need to navigate to the bin folder inside wherever 
 
 ![MongoServer](https://user-images.githubusercontent.com/22517451/56507744-2cff6180-651a-11e9-8daa-3962bb3a8c4b.PNG)
 
-### Starting the Java Backend
+### Starting the Java Back-end
 To start the java backend's Thorntail server, you need to open a command console in the "ProjectBackeEnd" folder. If you made any changes to the code you will need to do a "mvn clean install". Once this is done you can cd into the "target" directory. Once inside the target directory, type "java - jar demo-thorntail.jar".
 
 ![StartBackEnd](https://user-images.githubusercontent.com/22517451/56507723-24a72680-651a-11e9-920c-0ddaa0c2ffdb.PNG)
@@ -74,6 +74,11 @@ To start the java backend's Thorntail server, you need to open a command console
 You will know the server has started when the "Thorntail is Ready" message appears at the bottom of the command window.
 
 ![Ready](https://user-images.githubusercontent.com/22517451/56507751-3092e880-651a-11e9-928f-f8b2a4ff3e76.PNG)
+
+### Running the Angular Front-end
+To run the Angular front-end, you need only navigate to inside the "ProjectFrontEnd" folder inside a command window, and type "ng serve -o". This will start up the web application in your systems default browser. The "-o" allows you to change the angular code without re-running the angular server as the server will auto-detect any changes made to the source code. 
+
+If you wish to make changes to and edit any of the java code, you will need to restart the Thorntail server in order for those changes to be observed.
 
 
 
