@@ -47,4 +47,9 @@ This project uses eclipse to edit the project's java back end. To import this pa
 
 ![Open](https://user-images.githubusercontent.com/22517451/56506363-1e16b000-6516-11e9-912a-b65e95aebef6.PNG)
 
+### Visual Studio Code
+To open this project in Visual Studio code, you only need to navigate to the "ProjectFrontEnd" folder, right click and select "Open in Visual Studio".
+
+![VS](https://user-images.githubusercontent.com/22517451/56506482-836aa100-6516-11e9-9c49-3d367870d01d.PNG)
+
  
