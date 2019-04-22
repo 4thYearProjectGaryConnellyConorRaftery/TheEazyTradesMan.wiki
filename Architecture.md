@@ -33,3 +33,6 @@ Angular is a popular web application development framework that is also maintain
 
 ### Bootstrap
 Bootstrap is an open source CSS framework that provides templates for styling dynamic web-applications. Bootstrap was the main tool used to create the ideal look and feel for the project. 
+
+## System Architecture
+All of the components summarised above interlace seamlessly with each other to give the appearance of a monolithic system. The Hibernate API on the logic tier is used to query data to and from the Mongo database on the data tier. The Hibernate API then exposes this data to the Jax-rs RESTful endpoints on the logic tier. The Angular6 web-client on the presentation tier then accesses this data on the RESTful endpoints via HTTP requests. The data on the presentation tier is then processed and formatted before being available to the end user for interactions.
