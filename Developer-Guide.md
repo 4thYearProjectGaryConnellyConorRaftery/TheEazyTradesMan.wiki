@@ -71,6 +71,8 @@ To start the java backend's Thorntail server, you need to open a command console
 
 ![StartBackEnd](https://user-images.githubusercontent.com/22517451/56507723-24a72680-651a-11e9-920c-0ddaa0c2ffdb.PNG)
 
+You will know the server has started when the "Thorntail is Ready" message appears at the bottom of the command window.
+
 ![Ready](https://user-images.githubusercontent.com/22517451/56507751-3092e880-651a-11e9-928f-f8b2a4ff3e76.PNG)
 
 
