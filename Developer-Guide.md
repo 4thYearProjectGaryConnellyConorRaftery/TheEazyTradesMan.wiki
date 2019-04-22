@@ -16,3 +16,6 @@ The tools you need to to have on your device before downloading this project are
 ## Project Download
 Download the project from github by navigating to the [repository](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan) and clicking "Download ZIP".
 
+![Download](https://user-images.githubusercontent.com/22517451/56504820-b2cadf00-6511-11e9-8abd-09bf42ac03d0.PNG)
+
+
