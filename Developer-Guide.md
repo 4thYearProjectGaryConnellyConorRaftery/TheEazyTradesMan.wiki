@@ -64,5 +64,13 @@ This project can be up and running in three simple steps.
 
 To run the mongo server, you need to navigate to the bin folder inside wherever you have all of your mongo files. Inside the bin folder, navigate to the mongod.exe, and double click the executable. You will know the server has started when it days it is waiting for connections on port 27017. 
 
+![MongoServer](https://user-images.githubusercontent.com/22517451/56507744-2cff6180-651a-11e9-8daa-3962bb3a8c4b.PNG)
+
+### Starting the Java Backend
+![StartBackEnd](https://user-images.githubusercontent.com/22517451/56507723-24a72680-651a-11e9-920c-0ddaa0c2ffdb.PNG)
+
+![Ready](https://user-images.githubusercontent.com/22517451/56507751-3092e880-651a-11e9-928f-f8b2a4ff3e76.PNG)
+
+
 
  
