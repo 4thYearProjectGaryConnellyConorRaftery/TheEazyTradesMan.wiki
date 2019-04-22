@@ -9,6 +9,7 @@ The tools you need to to have on your device before downloading this project are
 * Maven - [Apache Maven](https://maven.apache.org/).
 * MongoDB - [Mongo](https://www.mongodb.com/download-center).
 * Eclipse IDE - [Eclipse](https://www.eclipse.org/downloads/).
+* Visual Studio Code - [Code](https://code.visualstudio.com/docs/setup/windows).
 * Angular6 - [Angular](https://angular.io/).
 * Angular CLI - [CLI](https://cli.angular.io/).
 
