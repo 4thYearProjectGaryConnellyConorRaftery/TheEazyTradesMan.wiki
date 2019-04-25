@@ -24,4 +24,6 @@ If you wish to go back to the readme you can click [here](https://github.com/4th
 
 ## Prototype
 
+![Prototype](https://user-images.githubusercontent.com/22517451/56772561-6e11a300-67b2-11e9-947d-65389eca6802.jpg)
+
 If you wish to view some earlier snapshots of the application as it was being developed, you can do so by clicking here.
