@@ -16,3 +16,5 @@ When the project packages were uploaded to the virtual machine, they couldn't be
 
 ![Firewall](https://user-images.githubusercontent.com/22517451/56760817-e452dd00-6793-11e9-9557-bac90c04d736.png)
 
+These rules were initially just configured for port 4200, because that is the port that the angular web server is running on. Later on, these same rules needed to be configured for port 8080. This was to allow API calls to be made to the Jax-rs RESTful service. 
+
