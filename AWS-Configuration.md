@@ -12,4 +12,4 @@ A remote desktop is a piece of software or operating system, that allows allows 
 ## Configuration
 ![AWSconfig](https://user-images.githubusercontent.com/22517451/56759690-74dbee00-6791-11e9-9023-999d6409691f.jpg)
 
-
+When the project packages were uploaded to the virtual machine, they couldn't be run straight away without first doing some configuration. The first thing that was done, was the firewall had to be considered to allow HTTP requests and responses to the server.  
