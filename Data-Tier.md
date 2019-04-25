@@ -24,7 +24,6 @@ In this project, mongo is used to store all of the non-sensitive application dat
 ![FireBase](https://user-images.githubusercontent.com/22517451/56064138-0c404a80-5d69-11e9-9125-eec60956ba3f.png)
 
 Firebase is used to store sensitive data such as user emails and passwords. Firebase provides very secure data storage. In this application Firebase is used to authenticate users. 
-Conor.
 
 
 Firebase is also used in this application to provide users a way to log into the app using social media. This is a nice added feature that makes life much easier for users that don't want to keep track of another account or another password.
