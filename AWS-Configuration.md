@@ -21,3 +21,5 @@ These rules were initially just configured for port 4200, because that is the po
 ## Version Control
 With all of these configurations working, the development team could now start hosting the application publicly. Whenever there was a change that needed to be pushed to the AWS server, the change was first pushed from the developers local machine to Github. When all of the changes were pushed, they were pulled down to a staging area on the AWS instance. Automated tests were ran against the new changes here to ensure that no unexpected bugs had crept in. If the tests passed, then the actual project running on the public port was updated. 
 
+![Control](https://user-images.githubusercontent.com/22517451/56761684-e28a1900-6795-11e9-858a-8505d8374393.png)
+
