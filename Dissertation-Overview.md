@@ -41,4 +41,4 @@ believes they should have spent more time on.
 
 ![Conclusion](https://user-images.githubusercontent.com/22517451/56518870-765ea980-6538-11e9-997e-63872085eafa.jpg)
 
-The conclusion will summarise the project against the development team’soriginal  aims  and  objectives.   The  various  valuable  lessons  that  the  devel-opment team learned throughout this projects construction will also be dis-cussed in detail as well as possible future developments.
+The conclusion will summarize the project against the development team’s original  aims  and  objectives.   The  various  valuable  lessons  that  the  development team learned throughout this project's construction will also be discussed in detail as well as possible future developments.
