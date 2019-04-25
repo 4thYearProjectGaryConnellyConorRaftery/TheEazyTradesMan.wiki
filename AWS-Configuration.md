@@ -10,4 +10,6 @@ The first thing that was needed was an aws account. This was very easily achieve
 A remote desktop is a piece of software or operating system, that allows allows a personal computer's desktop to be run remotely on one device, while being displayed on a separate client device. This allows users to connect and interact with the remote computer as if it were local. EC2 offers such a service. The users can upload files and folders onto an EC2 instance and run software programs if they so wish. 
 
 ## Configuration
+![AWSconfig](https://user-images.githubusercontent.com/22517451/56759690-74dbee00-6791-11e9-9023-999d6409691f.jpg)
+
 
