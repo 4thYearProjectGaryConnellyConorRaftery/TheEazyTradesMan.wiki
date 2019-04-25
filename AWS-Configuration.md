@@ -1,1 +1,1 @@
-![AWS-EC2-Amazon-Cloud-Computing-Bill](https://user-images.githubusercontent.com/22517451/56753756-30495600-6783-11e9-839c-ce38a5d0429b.jpg)
+![cloud](https://user-images.githubusercontent.com/22517451/56753883-81594a00-6783-11e9-8496-e1dce0fc9585.jpg)
