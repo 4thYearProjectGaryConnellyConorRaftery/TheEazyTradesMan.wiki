@@ -12,7 +12,7 @@ If you wish to download the java docs for the Database Connectivity and RESTful 
 
 ## Typedocs
 
-If you wish to download the java docs for the Angular Wep Application(Front-end) of this application, you can do so by clicking here and reading the instructions that follow.
+If you wish to download the java docs for the Angular Wep Application(Front-end) of this application, you can do so by clicking [here](https://github.com/4thYearProjectGaryConnellyConorRaftery/TypeDocs) and reading the instructions that follow.
 
 ##Readme
 
