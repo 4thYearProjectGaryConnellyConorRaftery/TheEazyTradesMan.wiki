@@ -7,10 +7,14 @@ The Dissertation corresponding to this project can be found here.
 
 ## Javadocs
 
+![JavadocLogo](https://user-images.githubusercontent.com/22517451/56772318-7cab8a80-67b1-11e9-8d71-25b14465a7bc.png)
+
 If you wish to download the java docs for the Database Connectivity and RESTful service(Java Back-end) of this application, you can do so by clicking [here](https://github.com/4thYearProjectGaryConnellyConorRaftery/JavaDocs) and reading the instructions that follow.
 
 
 ## Typedocs
+
+![TypedocLogo](https://user-images.githubusercontent.com/22517451/56772319-7e754e00-67b1-11e9-8cff-2304f38dccf3.png)
 
 If you wish to download the java docs for the Angular Wep Application(Front-end) of this application, you can do so by clicking [here](https://github.com/4thYearProjectGaryConnellyConorRaftery/TypeDocs) and reading the instructions that follow.
 
