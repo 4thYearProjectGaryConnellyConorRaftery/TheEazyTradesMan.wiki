@@ -1,1 +1,1 @@
-Firebase Configuration.
+![FirebaseConfig](https://user-images.githubusercontent.com/22517451/56763782-19166280-679b-11e9-9844-dd63adc0f804.png)
