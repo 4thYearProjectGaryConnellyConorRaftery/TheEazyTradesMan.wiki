@@ -17,6 +17,13 @@ Firebase was used in the development of this application to authenticate users a
 
 In order to begin hooking an application up to Firebase, a Firebase account must be created. This can easily be done by following this [link](https://firebase.google.com/?gclid=CjwKCAjwtYXmBRAOEiwAYsyl3B4qLFJF01aL4RB1A7GIKCPE60RYcGcK5PEkNMU3zPyBF6dUXU7pfRoCJE0QAvD_BwE) and following the easy to use instructions. Once a project has been created on Firebase, it can be configured for the application by clicking the "Add Firebase to your web app" button. This will then present the user with configuration information like the following:
 
+![FirebaseCredentials](https://user-images.githubusercontent.com/22517451/56765881-02263f00-67a0-11e9-9c14-9994cb77115a.PNG)
+
+These credentials can then be added to the application configuration file, in the case of this application it was the 'environment.ts' file located in the angular web-app. 
+After this, the user can install the Firebase dependencies into the angular app by doing a "npm install". From here, the development team could begin writing the code that can authenticate users using Firebase. For more information on how these methods work or how they were written, please have a read of the DISSERTATION Chapter 4 Section 4.5 Authentication. 
+
+
+
 
 
 
