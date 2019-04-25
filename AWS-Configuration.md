@@ -18,3 +18,6 @@ When the project packages were uploaded to the virtual machine, they couldn't be
 
 These rules were initially just configured for port 4200, because that is the port that the angular web server is running on. Later on, these same rules needed to be configured for port 8080. This was to allow API calls to be made to the Jax-rs RESTful service. 
 
+## Version Control
+With all of these configurations working, the development team could now start hosting the application publicly. Whenever there was a change that needed to be pushed to the AWS server, the change was first pushed from the developers local machine to Github. When all of the changes were pushed, they were pulled down to a staging area on the AWS instance. Automated tests were ran against the new changes here to ensure that no unexpected bugs had crept in. If the tests passed, then the actual project running on the public port was updated. 
+
