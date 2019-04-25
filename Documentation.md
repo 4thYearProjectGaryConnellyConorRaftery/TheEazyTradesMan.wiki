@@ -7,7 +7,7 @@ The Dissertation corresponding to this project can be found here.
 
 ## Javadocs
 
-If you wish to download the java docs for the Database Connectivity and RESTful service(Java Back-end) of this application, you can do so by clicking here and reading the instructions that follow.
+If you wish to download the java docs for the Database Connectivity and RESTful service(Java Back-end) of this application, you can do so by clicking [here](https://github.com/4thYearProjectGaryConnellyConorRaftery/JavaDocs) and reading the instructions that follow.
 
 
 ## Typedocs
