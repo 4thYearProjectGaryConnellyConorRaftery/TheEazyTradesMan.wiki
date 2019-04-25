@@ -6,3 +6,8 @@ This section of the Wiki will look at the basics of how the AWS remote desktop w
 The first thing that was needed was an aws account. This was very easily achieved by navigating to this [Amazon](https://aws.amazon.com/ec2/) website and following the simple instructions. 
 
 ## The Remote Desktop
+
+A remote desktop is a piece of software or operating system, that allows allows a personal computer's desktop to be run remotely on one device, while being displayed on a separate client device. This allows users to connect and interact with the remote computer as if it were local. EC2 offers such a service. The users can upload files and folders onto an EC2 instance and run software programs if they so wish. 
+
+## Configuration
+
