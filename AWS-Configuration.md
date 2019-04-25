@@ -3,4 +3,4 @@
 This section of the Wiki will look at the basics of how the AWS remote desktop was configured to host the application. 
 
 ## The AWS account
-The first thing that was needed was an aws account. This was very easily achieved by navigating to this (Amazon)[https://aws.amazon.com/ec2/] website
+The first thing that was needed was an aws account. This was very easily achieved by navigating to this [Amazon](https://aws.amazon.com/ec2/) website
