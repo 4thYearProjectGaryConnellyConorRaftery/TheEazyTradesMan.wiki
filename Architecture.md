@@ -6,7 +6,7 @@ This section will discuss the general architecture of this application. The syst
 The data tier is the term used to describe the components of the application that store data. There are two technologies used in this application for data storage. 
 
 ### MongoDG
-MongoDB is a cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemata. In this application, the Mongo database was used to store user and general application data. For a more detailed explanation of this, please refer to the [Data Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Data-Tier) wiki page, or read the "Data Tier" section in the "System Design" chapter of the dissertation.
+MongoDB is a cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemata. In this application, the Mongo database was used to store user and general application data. For a more detailed explanation of this, please refer to the [Data Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Data-Tier) wiki page, or read the "Data Tier" section in the "System Design" chapter of the [dissertation](https://github.com/4thYearProjectGaryConnellyConorRaftery/Dissertation/blob/master/Dissertation.pdf).
 
 ### Firebase
 Firebase is a mobile and wep application platform that is developed and maintained by Google. Firebase also has user authentication services available. In this system, Firebase was used to store user's usernames and passwords. Firebase is then used to authenticate the users when they login or register with an account. To read more about how this process works please refer to the [Data Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Data-Tier) section of this wiki, or read the "Firebase" section of the "System Design" chapter in the dissertation.  
@@ -36,3 +36,6 @@ Bootstrap is an open source CSS framework that provides templates for styling dy
 
 ## System Architecture
 All of the components summarised above interlace seamlessly with each other to give the appearance of a monolithic system. The Hibernate API on the logic tier is used to query data to and from the Mongo database on the data tier. The Hibernate API then exposes this data to the Jax-rs RESTful endpoints on the logic tier. The Angular6 web-client on the presentation tier then accesses this data on the RESTful endpoints via HTTP requests. The data on the presentation tier is then processed and formatted before being available to the end user for interactions.
+
+
+
