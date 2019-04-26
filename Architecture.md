@@ -23,7 +23,7 @@ In this application, Jax-rs was is used to expose job, worker, and customer data
 ### Hibernate OGM
  Hibernate OGM(Object Grid Mapping) is an API that follows JPA(Java Persistence API) standards. In this system, Hibernate OGM is used to transact data to and from the Mongo database and the java application.
 
- To find out more about how these processes work please refer to the [Logic Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Logic-Tier) page of this wiki, or read the "Logic Tier" section of the "System Design" chapter of the dissertation. To find out more about the technologies that operate these processes please read the "Logic Tier" section of the "Technologies" chapter in the [dissertation](https://github.com/4thYearProjectGaryConnellyConorRaftery/Dissertation/blob/master/Dissertation.pdf).
+ To find out more about how these processes work please refer to the [Logic Tier](https://github.com/4thYearProjectGaryConnellyConorRaftery/TheEazyTradesMan/wiki/Logic-Tier) page of this wiki, or read the "Logic Tier" section of the "System Design" chapter of the [dissertation](https://github.com/4thYearProjectGaryConnellyConorRaftery/Dissertation/blob/master/Dissertation.pdf). To find out more about the technologies that operate these processes please read the "Logic Tier" section of the "Technologies" chapter in the [dissertation](https://github.com/4thYearProjectGaryConnellyConorRaftery/Dissertation/blob/master/Dissertation.pdf).
 
 ## Presentation Tier:
 The presentation tier is the phrase used to describe the components of the system that the end users interact with. In this application, Angular6 and Bootstrap are the main technologies that make up the presentation tier.
