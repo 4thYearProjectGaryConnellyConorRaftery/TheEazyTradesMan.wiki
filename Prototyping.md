@@ -15,6 +15,8 @@ This wiki page just contains some snapshots of earlier versions of the applicati
 
 ![PrototypeLogin](https://user-images.githubusercontent.com/22517451/56811340-64c71b80-6830-11e9-93c9-76561e6cdb0c.png)
 
+* This was a previous version of the page the user is directed to in order to view a job on the map. All Google Map functionality was working at this point, there was just no styling applied.
+
 ![PrototypeMaps](https://user-images.githubusercontent.com/22517451/56811344-65f84880-6830-11e9-8d6b-b944188a31d3.png)
 
 ![PrototypePost](https://user-images.githubusercontent.com/22517451/56811347-67297580-6830-11e9-86f9-276fb6aca9bf.png)
