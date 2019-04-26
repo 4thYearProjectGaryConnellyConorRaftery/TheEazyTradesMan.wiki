@@ -19,6 +19,8 @@ This wiki page just contains some snapshots of earlier versions of the applicati
 
 ![PrototypeMaps](https://user-images.githubusercontent.com/22517451/56811344-65f84880-6830-11e9-8d6b-b944188a31d3.png)
 
+* This was a snapshot taken of when the developers were connecting the angular web application to the java RESTful service. The team had JSON data outputting at the bottom of the form as a convenient way of checking if the form was populating with data before it gets sent to the REST API.
+
 ![PrototypePost](https://user-images.githubusercontent.com/22517451/56811347-67297580-6830-11e9-86f9-276fb6aca9bf.png)
 
 ![PrototypeProfile](https://user-images.githubusercontent.com/22517451/56811348-68f33900-6830-11e9-988e-8f7caf84c568.png)
