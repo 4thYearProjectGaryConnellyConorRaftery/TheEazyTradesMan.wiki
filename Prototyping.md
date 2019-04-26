@@ -23,6 +23,8 @@ This wiki page just contains some snapshots of earlier versions of the applicati
 
 ![PrototypePost](https://user-images.githubusercontent.com/22517451/56811347-67297580-6830-11e9-86f9-276fb6aca9bf.png)
 
+* This snapshot was taken also at the time the development team were connecting the angular web application to the java RESTful service. As can be seen, they were checking if the worker profile was rendering with the correct data from the database. Underneath the worker's profile, the team were outputting JSON data as a convenient way of checking if the data getting returned from the REST API matched the data that was being rendered in the worker's profile.
+
 ![PrototypeProfile](https://user-images.githubusercontent.com/22517451/56811348-68f33900-6830-11e9-988e-8f7caf84c568.png)
 
 ![ProrotypeYourJobs](https://user-images.githubusercontent.com/22517451/56811321-5e38a400-6830-11e9-9bba-4ba2013917a5.png)
