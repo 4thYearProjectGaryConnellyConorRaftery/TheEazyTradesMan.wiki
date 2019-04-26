@@ -2,9 +2,8 @@
 
 ## Authors: Gary Connelly, Conor Raftery
 
+![Architecture](https://user-images.githubusercontent.com/22517451/56809870-ca190d80-682c-11e9-8b92-a7c0eeced27b.png)
 
-
-<p align="center"><img src="https://user-images.githubusercontent.com/22517451/56047175-c8cfe700-5d3c-11e9-8949-2da441a6ff44.PNG" width="500" height="250"></p>
 
 Welcome to the TheEazyTradesMan wiki!
 * Navigate our wiki using the links on the right hand side →
