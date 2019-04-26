@@ -2,7 +2,7 @@
 
 This wiki page just contains some snapshots of earlier versions of the application during development.
 
-* This was one of the initial draughts for the "myJobs" page. At this point in development, there was no automatic time stamping and the "View Map" button was not connected to anything.
+* This was one of the initial drafts for the "myJobs" page. At this point in development, there was no automatic time stamping and the "View Map" button was not connected to anything.
 
 ![Prototype1](https://user-images.githubusercontent.com/22517451/56811326-60026780-6830-11e9-80f8-eb6a5560f0ec.png)
 
@@ -28,6 +28,6 @@ This wiki page just contains some snapshots of earlier versions of the applicati
 ![PrototypeProfile](https://user-images.githubusercontent.com/22517451/56811348-68f33900-6830-11e9-988e-8f7caf84c568.png)
 
 
-* This was the first draught for the worker's "My Jobs" page. At this point, there was no configuration done to render any data to this page. The development team were just putting the view template in place so that data could be routed to it at a later stage.
+* This was the first draft for the worker's "My Jobs" page. At this point, there was no configuration done to render any data to this page. The development team were just putting the view template in place so that data could be routed to it at a later stage.
 
 ![ProrotypeYourJobs](https://user-images.githubusercontent.com/22517451/56811321-5e38a400-6830-11e9-9bba-4ba2013917a5.png)
