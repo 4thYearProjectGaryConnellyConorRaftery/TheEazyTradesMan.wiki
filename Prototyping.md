@@ -11,6 +11,8 @@ This wiki page just contains some snapshots of earlier versions of the applicati
 
 ![PrototypeHome](https://user-images.githubusercontent.com/22517451/56811333-62fd5800-6830-11e9-9558-27cf686036e9.png)
 
+* This was an early version of the Login page. At this stage, most of the user authentication was working. However the team were having trouble getting Google authentication to work and ended up removing this option from the login page.
+
 ![PrototypeLogin](https://user-images.githubusercontent.com/22517451/56811340-64c71b80-6830-11e9-93c9-76561e6cdb0c.png)
 
 ![PrototypeMaps](https://user-images.githubusercontent.com/22517451/56811344-65f84880-6830-11e9-8d6b-b944188a31d3.png)
