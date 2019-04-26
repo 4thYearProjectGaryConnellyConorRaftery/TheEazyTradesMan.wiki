@@ -1,9 +1,19 @@
 ![Documentation](https://user-images.githubusercontent.com/22517451/56771669-35bc9580-67af-11e9-8622-cdb756224f4e.jpg)
 
-## Dissertation
-The Dissertation corresponding to this project can be found here.
+## Dissertation<a name = "dissertation"></a>
 
-## Video
+Click on the image below to view the dissertation.
+<kbd>[![Dissertation](https://user-images.githubusercontent.com/22517432/56830288-e08b8d00-685d-11e9-8d16-0d18a1e35c0d.PNG)](https://github.com/4thYearProjectGaryConnellyConorRaftery/Dissertation/blob/master/Dissertation.pdf)</kbd>
+
+## Video Demo<a name = "demo"></a>
+
+### Brief Video Demo
+<kbd>[![2 Minute Video](https://user-images.githubusercontent.com/22517432/56829713-66a6d400-685c-11e9-9398-ca6451145dc3.PNG)](https://youtu.be/JxoHPQVQr_A)</kbd>
+
+### In-Depth Video Demo
+<kbd>[![Indepth Video](https://user-images.githubusercontent.com/22517432/56829616-29424680-685c-11e9-9885-35d9364a9d11.PNG)](https://youtu.be/zbEItHRyYdw)</kbd>
+
+[Top](#contents) 
 
 ## Javadocs
 
