@@ -2,7 +2,7 @@
 
 This wiki page just contains some snapshots of earlier versions of the application during development.
 
-* This was one of the initial draughts for the "myJobs" page.
+* This was one of the initial draughts for the "myJobs" page. At this point in development, there was no automatic time stamping and the "maps" button was not connected to anything.
 ![Prototype1](https://user-images.githubusercontent.com/22517451/56811326-60026780-6830-11e9-80f8-eb6a5560f0ec.png)
 
 ![PrototypeHome](https://user-images.githubusercontent.com/22517451/56811333-62fd5800-6830-11e9-9558-27cf686036e9.png)
