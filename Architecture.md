@@ -1,4 +1,4 @@
-Project Diagram here:
+![Architecture](https://user-images.githubusercontent.com/22517451/56809870-ca190d80-682c-11e9-8b92-a7c0eeced27b.png)
 
 This section will discuss the general architecture of this application. The system architecture can be broken down into three sub-components; the data tier, the logic tier, and the presentation tier. Here, the basic make up of each tier, as well as the technologies used in the development of each tier will be discussed.
 
