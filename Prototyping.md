@@ -1,3 +1,18 @@
 ![Prototype](https://user-images.githubusercontent.com/22517451/56810298-d3ef4080-682d-11e9-8f0f-c53a0ed835a1.png)
 
 This wiki page just contains some snapshots of earlier versions of the application during development.
+
+
+![ProrotypeYourJobs](https://user-images.githubusercontent.com/22517451/56811321-5e38a400-6830-11e9-9bba-4ba2013917a5.png)
+
+![Prototype1](https://user-images.githubusercontent.com/22517451/56811326-60026780-6830-11e9-80f8-eb6a5560f0ec.png)
+
+![PrototypeHome](https://user-images.githubusercontent.com/22517451/56811333-62fd5800-6830-11e9-9558-27cf686036e9.png)
+
+![PrototypeLogin](https://user-images.githubusercontent.com/22517451/56811340-64c71b80-6830-11e9-93c9-76561e6cdb0c.png)
+
+![PrototypeMaps](https://user-images.githubusercontent.com/22517451/56811344-65f84880-6830-11e9-8d6b-b944188a31d3.png)
+
+![PrototypePost](https://user-images.githubusercontent.com/22517451/56811347-67297580-6830-11e9-86f9-276fb6aca9bf.png)
+
+![PrototypeProfile](https://user-images.githubusercontent.com/22517451/56811348-68f33900-6830-11e9-988e-8f7caf84c568.png)
