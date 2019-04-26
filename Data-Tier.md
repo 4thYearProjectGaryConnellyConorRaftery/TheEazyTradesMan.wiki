@@ -3,7 +3,7 @@
 
 ## Introduction
 
-This part of the wiki will discuss what a data tier is, and the context of the data tier in this project. This section will also give a very high level abstract explanation as to how the data tier  in this application works. The implementation of the data tier is discussed in much greater detail in the dissertation(LINK). This is just a high level overview.
+This part of the wiki will discuss what a data tier is, and the context of the data tier in this project. This section will also give a very high level abstract explanation as to how the data tier  in this application works. The implementation of the data tier is discussed in much greater detail in the [dissertation](https://github.com/4thYearProjectGaryConnellyConorRaftery/Dissertation/blob/master/Dissertation.pdf). This is just a high level overview.
 
 ## What is a data tier?
 A data tier is a catch-all  phrase  used  to  describe  any  mechanism  usedto allow for the storage and manipulation of data in the application.  More often than not, these mechanisms are databases. On an enterprise application, the data tier would be configured with network storage and a cluster database. Typically standby system or database is maintained and kept ready in case the primary data server/s goes down.
